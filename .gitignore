@@ -1,0 +1,5 @@
+.venv/
+.venv-cam/
+__pycache__/
+*.pyc
+*.pyo
